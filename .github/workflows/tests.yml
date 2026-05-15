@@ -101,6 +101,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements/server.txt
           pip install -r requirements/tutorbot.txt
+          pip install -r requirements/cli.txt
           pip install pytest pytest-asyncio
 
       - name: Create minimal runtime config
